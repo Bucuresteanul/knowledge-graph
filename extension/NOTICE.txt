@@ -1,0 +1,7 @@
+Universal Knowledge Graph — Personal Knowledge Intelligence AI Engine
+Created by BanIKa · patoshi.agency
+
+This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+The license does not grant rights to the names, product marks, logos, site favicons, or third-party trademarks. Original project logo: connected network mark.
+Source: https://github.com/Bucuresteanul/knowledge-graph

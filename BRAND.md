@@ -1,0 +1,3 @@
+# Universal Knowledge Graph — brand identity
+The canonical logo is a mint five-node knowledge graph on a deep navy rounded square, with a bright central node. It represents connected personal knowledge. Use the actual bundled PNG at each size: extension/icons/icon16.png, icon32.png, icon48.png, icon128.png. Do not substitute generic letters or a browser logo.
+Use it in the extension toolbar, manager, popup, browser page favicon, README, catalog and public project materials. Credit: **Created by BanIKa · patoshi.agency**. The project-maintained logo is distinct from page favicons and smart folder icons.

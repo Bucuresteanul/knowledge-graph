@@ -7,3 +7,5 @@ Publisher: BanIKa · patoshi.agency.
 4. Enable GitHub Issues and make the reviewed repository public. Verify suggestions from an unauthenticated account.
 5. Prepare actual screenshots, description, privacy policy and 128-pixel icon; upload the extension-only ZIP to Opera Add-ons for moderation.
 6. No new features before launch unless a blocker requires correction. Later improvements go into Issues and normal versioned releases.
+
+15 December 2026: user smoke test confirmed OSS10 opens in Opera and icons/favicons are visible. This does not verify all native AI, WebMCP, import or undo behavior. Licensed build changes branding and documentation, not the underlying bookmark algorithms.
