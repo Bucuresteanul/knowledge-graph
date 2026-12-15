@@ -1,3 +1,3 @@
-const assert=require('node:assert/strict'),w=require('../extension/workspace.js'),r=require('../extension/reasoning.js');
+const assert=require('node:assert/strict'),w=require('../extension/workspace.js'),r=require('../extension/REASONING-ENGINE.js');
 const rows=[{id:'a',t:'Zeta Linux',h:'a.test',path:['Bar','A'],p:'Bar / A',projects:['P'],documents:[{text:'Linux'}],relations:[{target:'b',type:'related'}]},{id:'b',t:'Alfa',h:'b.test',path:['Bar','B'],p:'Bar / B',projects:['P','Q']}];
 assert.deepEqual(w.browse(rows,'','title',r).map(x=>x.id),['b','a']);assert.deepEqual(w.browse(rows,'Linux','relevance',r).map(x=>x.id),['a']);assert.equal(w.browse(rows,'missing','relevance',r).length,0);assert.equal(w.folderCounts(rows).find(x=>x.path.join('/')==='Bar').count,2);assert.equal(w.folderCounts(rows).length,3);assert.deepEqual(w.goldMetrics(rows),{resources:2,documents:1,relations:1,projects:2});console.log('6 workspace assertions passed');

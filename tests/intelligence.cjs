@@ -1,0 +1,15 @@
+const assert=require('node:assert/strict'),c=require('../extension/COGNITIVE-ENGINE.js'),core=require('../extension/CORE-ENGINE.js');
+const base={schema_version:3,projects:['Project'],resources:[{id:'one',u:'https://example.test/one',t:'Research',p:'Area / Folder',h:'example.test',kind:'site',web:'',notes_user:'secretword',projects:['Project'],tags:[],relations:[{target:'two',type:'related'}],documents:[{name:'synthetic',added:'2026-01-01',text:'Aplicación propuesta: testword\nLímites: limitword'}]},{id:'two',u:'https://example.test/two',t:'Reference',p:'Area / Other',h:'example.test',kind:'site',web:'',notes_user:'',projects:[],tags:[],relations:[]}]};
+const hist={identities:{},edges:[],proposals:[],quality:{}};
+const before=JSON.stringify(base);
+assert.equal(c.validate(base),base);
+assert.deepEqual(core.project(base,hist).metrics,{resources:2,documents:1,relations:1,projects:1,notes:1,historical:0});
+assert.equal(c.search(base,'testword').status,'EVIDENCE_CANDIDATES');
+const p=c.search(base,'testword').passages[0];assert.equal(p.category,'OPPORTUNITIES');assert.equal(p.sourceType,'UNVERIFIED_DOCUMENT');assert(c.verify(base,p));assert(!c.verify(base,{...p,quote:p.quote+'!'}));
+assert.equal(c.search(base,'limitword').status,'LIMITS_ONLY');
+assert.equal(c.search(base,'secretword').status,'UNKNOWN');assert.equal(c.search(base,'secretword',{includeNotes:true}).passages[0].sourceType,'PERSONAL_NOTE');
+assert.equal(c.search(base,'testword',{project:'Unknown'}).status,'UNKNOWN');
+assert.throws(()=>c.validate({...base,resources:[...base.resources,base.resources[0]]}));
+assert.throws(()=>c.validate({...base,resources:[base.resources[0]]}));
+assert.equal(JSON.stringify(base),before);
+console.log('14 intelligence assertions passed');
