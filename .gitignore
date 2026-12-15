@@ -1,0 +1,8 @@
+*.sqlite*
+*.kgv
+DATA.json
+SESSION*.json
+*BOOKMARKS*.html
+*.pem
+.env*
+node_modules/
