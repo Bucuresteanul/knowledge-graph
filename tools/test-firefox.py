@@ -7,7 +7,7 @@ with tempfile.TemporaryDirectory() as d:
  for f in [a,b]:subprocess.run([sys.executable,str(ROOT/'tools/build-firefox.py'),str(f)],check=True,capture_output=True)
  assert hashlib.sha256(a.read_bytes()).digest()==hashlib.sha256(b.read_bytes()).digest()
  with zipfile.ZipFile(a) as z:
-  m=json.loads(z.read('manifest.json')); assert m['manifest_version']==3 and m['version']=='1.1.0'
+  m=json.loads(z.read('manifest.json')); assert m['manifest_version']==3 and m['version']=='1.2.0'
   assert m['author']=='BanIKa' and m['permissions']==['bookmarks'] and 'host_permissions' not in m
   assert m['background']=={'scripts':['autostart.js']}
   assert m['browser_specific_settings']['gecko']['data_collection_permissions']=={'required':['none']}

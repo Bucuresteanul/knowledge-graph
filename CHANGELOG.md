@@ -1,3 +1,6 @@
+## 1.2.0 — protected import candidate
+Add-only routing into current folders, explicit per-group approval for new folders, conservative ambiguity handling, revalidation and journal-based undo. Spanish, English and Romanian UI. Native browser testing pending.
+
 # Historical development notes (not current product documentation)
 
 Earlier release notes below describe their respective prototypes, including pre-license states.

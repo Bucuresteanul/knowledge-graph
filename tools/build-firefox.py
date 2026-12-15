@@ -43,7 +43,6 @@ def build(dest):
                     s=replace_once(s,'new Promise((ok,no)=>chrome.bookmarks.create(data,v=>chrome.runtime.lastError?no(Error(chrome.runtime.lastError.message)):ok(v)))','browser.bookmarks.create(data)')
                     s=replace_once(s,'new Promise((ok,no)=>chrome.bookmarks.remove(id,()=>chrome.runtime.lastError?no(Error(chrome.runtime.lastError.message)):ok()))','browser.bookmarks.remove(id)')
                     s=s.replace('document.modelContext','null').replace('root.SemanticEmbedder','undefined').replace('root.DecisionModel','undefined')
-                    s=replace_once(s,'for(const f of KGBookmarks.inventory(tree).folders){','for(const f of KGBookmarks.inventory(tree).folders.filter(f=>!tree.some(n=>String(n.id)===f.id))){')
                 if name=='automation-ui.js': s=s.replace('root.SemanticEmbedder','undefined')
                 if name=='ai-ui.js': s=s.replace('root.LanguageModel','undefined')
                 if name=='adapter.js':

@@ -8,7 +8,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 # Preserve public examples and source provenance; adapt only product UI labels.
 UI = {'index.html','popup.html','app.js','i18n.js','local-ai.js','semantic.js','advanced-ui.js'}
 TARGETS = {'chrome': 'Chrome', 'edge': 'Edge'}
-VERSION = '1.1.0'
+VERSION = '1.2.0'
 def build(target, dest):
     src = ROOT / 'extension'
     manifest = json.loads((src / 'manifest.json').read_text())
@@ -31,12 +31,12 @@ def build(target, dest):
                 # Locale consistency: use same product name in static strings and translations.
                 # Preserve the specific Web AI documentation link; it is an example, not instructions.
                 s = re.sub(r'(?<![./])\bOpera\b(?![./])', TARGETS[target], s)
-                s = s.replace('KG-OPERA-RECONCILIATION.json','KG-RECONCILIATION.json').replace('1.1.0',VERSION)
+                s = s.replace('KG-OPERA-RECONCILIATION.json','KG-RECONCILIATION.json').replace('1.2.0',VERSION)
                 if name == 'index.html':
                     s = s.replace('Activa Web AI en los ajustes de '+TARGETS[target]+' si tu equipo es compatible. La extensión no descarga modelos por sí sola.', 'La IA nativa es experimental; su disponibilidad depende del navegador y del equipo. La extensión no descarga modelos por sí sola.')
                 data = s.encode()
             elif name == 'feedback.js':
-                data = data.replace(b'Extension version: 1.1.0', b'Extension version: 1.1.0')
+                data = data.replace(b'Extension version: 1.2.0', b'Extension version: 1.2.0')
             # Store-ready metadata is separate; original license and mark unchanged.
             info = zipfile.ZipInfo(name, (2026,12,15,0,0,0))
             info.compress_type = zipfile.ZIP_DEFLATED

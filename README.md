@@ -9,6 +9,9 @@ Local-first open-source browser extension. It organizes bookmarks into a virtual
 ## Install
 Unpack the distribution ZIP. Open Opera's Extensions page, enable Developer mode, select Load unpacked and select the folder containing manifest.json. The source checkout uses the extension directory. Do not remove your old bookmarks or uninstall an existing instance before exporting backups and undo records.
 
+## Protected import (1.2.0 candidate)
+Default mode proposes existing folders by unique longest normalized path suffix (including optional icon prefixes), skips ambiguous/unmatched paths by default and allows selecting a different existing folder or explicitly approving a new child folder for each group. Preview and final confirmation precede any writes. Existing folders are never renamed, moved or deleted by this import mode. Duplicate HTTP(S) URLs are skipped; undo only removes unchanged recorded additions. No semantic guesses are applied silently. The inventory is rechecked before writes, but browser APIs are not transactional; avoid editing or syncing bookmarks during import. Existing smart, profile and original-path modes remain optional.
+
 ## Privacy and safety
 No telemetry, no background web requests, no private dataset bundled. Bookmark writes (import and optional folder-name symbols) require confirmation; undo is conservative and may report conflicts. The local browser model is optional. WebMCP is off by default and may involve a remote assistant. Read [PRIVACY.md](PRIVACY.md) for precise data flows.
 
