@@ -28,7 +28,12 @@ Opera is not a dependency for any other publication track. Keep the existing Ope
 | Chrome | Chrome Web Store | 1.1.0 candidate built; sign-in required, not submitted. |
 | Brave | Chrome Web Store | Candidate reuse, native smoke testing required. |
 | Vivaldi | Chrome Web Store | Candidate reuse, native smoke testing required. |
-| Firefox | Mozilla Add-ons | Port, signing and store validation pending. |
+| Firefox | Mozilla Add-ons | Unsigned 1.1.0 candidate built; native testing, signing and store validation pending. |
 | Safari | App Store Connect | API parity and packaging pending. |
 
 One canonical Git repository and release lineage. Each store has independent acceptance, publishing and rollback gates. A packaged candidate is not a published extension. Never ship private profiles, personal bookmark exports, or locally sensitive data. No cost or developer agreement acceptance without authorization.
+
+
+## Firefox local-only candidate
+
+Build with `python3 tools/build-firefox.py KG-FIREFOX-1.1.0-RC.zip`; verify with `python3 tools/test-firefox.py`. Firefox desktop 140 or newer, unsigned; temporary loading only until Mozilla signs it. The canonical engine files are byte-identical. The builder adapts bookmark APIs to promises and the manifest background to an event page, removes activeTab/scripting/favicon permissions, and disables the tested Chromium-dependent native AI, WebMCP, active page summary and prefilled GitHub feedback transmission. Generic resource icons are used, not site favicons. Feedback is an explicitly navigated blank GitHub issue; copy text manually. No bookmark URLs or drafts are transmitted by the extension itself. HTML export omits Firefox separators; do not treat it as a complete native Firefox backup. Native browser execution, data consent review, signing and certification are still pending. No claim of Firefox feature parity or Android support.
