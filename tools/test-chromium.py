@@ -14,7 +14,7 @@ with tempfile.TemporaryDirectory() as d:
         with zipfile.ZipFile(a) as z:
             assert z.testzip() is None
             m=json.loads(z.read('manifest.json'))
-            assert m['version']=='1.2.0' and m['author']=='BanIKa'
+            assert m['version']=='1.3.0' and m['author']=='BanIKa'
             assert 'developer' not in m and 'host_permissions' not in m
             assert set(m['permissions'])=={'activeTab','bookmarks','scripting','favicon'}
             assert 'connect-src \'none\'' in m['content_security_policy']['extension_pages']
@@ -27,8 +27,8 @@ with tempfile.TemporaryDirectory() as d:
                 assert 'BanIKa' in html and 'icons/icon' in html
                 for path in re.findall(r'<script src="([^"]+)"',html):
                     assert path in z.namelist()
-            assert '1.2.0' in z.read('index.html').decode()
-            assert b'Extension version: 1.2.0' in z.read('feedback.js')
+            assert '1.3.0' in z.read('index.html').decode()
+            assert b'Extension version: 1.3.0' in z.read('feedback.js')
             assert z.read('demo.js')==(ROOT/'extension/demo.js').read_bytes()
             for item in ['CORE-ENGINE.js','COGNITIVE-ENGINE.js','REASONING-ENGINE.js','SECURITY-ENGINE.js','LICENSE','NOTICE.txt','icons/icon128.png']:
                 assert z.read(item)==(ROOT/'extension'/item).read_bytes()
