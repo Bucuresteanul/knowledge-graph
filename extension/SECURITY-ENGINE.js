@@ -1,0 +1,8 @@
+const KGVault=(()=>{
+ const magic=new TextEncoder().encode('KGVAULT1'), limit=64*1024*1024, iterations=600000;
+ async function derive(password,salt){if(typeof password!=='string'||Array.from(password).length<1||Array.from(password).length>1024)throw Error('Frase inválida');const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);}
+ async function encrypt(raw,password){if(Array.from(password).length<14)throw Error('Utiliza una frase de al menos 14 caracteres');if(!raw.length||raw.length>limit)throw Error('Tamaño fuera de límites');const h=new Uint8Array(36);h.set(magic);h.set(crypto.getRandomValues(new Uint8Array(28)),8);const key=await derive(password,h.slice(8,24));const ct=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv:h.slice(24),additionalData:h,tagLength:128},key,raw));const out=new Uint8Array(h.length+ct.length);out.set(h);out.set(ct,36);return out;}
+ async function decrypt(blob,password){if(blob.length<=52||blob.length>limit+52||!magic.every((x,i)=>blob[i]===x))throw Error('Formato o tamaño no admitido');const h=blob.slice(0,36);const key=await derive(password,h.slice(8,24));try{return new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:h.slice(24),additionalData:h,tagLength:128},key,blob.slice(36)));}catch{throw Error('Contraseña incorrecta o archivo alterado');}}
+ return {encrypt,decrypt,limit};
+})();
+if(typeof module!=='undefined')module.exports=KGVault;
