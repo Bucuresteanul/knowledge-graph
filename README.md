@@ -1,4 +1,4 @@
-# Knowledge Graph — Opera pilot 0.2.0
+# Knowledge Graph — Opera pilot 0.3.0
 Private development candidate. No open-source license granted yet, pending dependency and ownership review.
 
 Install locally: unpack ZIP, open opera://extensions, enable developer mode, choose Load unpacked and select `extension` (the folder containing manifest.json). Click the extension icon and Open manager. Only bookmarks permission is requested; the code has no bookmark mutation calls, network calls, telemetry or persistent storage. The permission itself is read/write in Chromium, not a read-only permission.
@@ -11,3 +11,7 @@ Run `node tests/test.cjs`. Proposed license MPL-2.0 pending audit; do not publis
 
 Inventory now shows exact URL cardinality separately from bookmark count. The HTML reference is read into an inert template, not inserted into the visible document. Reconciliation lists missing exact strings, unexpected exact strings, duplicate groups, and paths without an expected suffix (browser root and import wrapper are tolerated). URL normalization by Opera can produce both a missing and unexpected string; do not treat these as confirmed lost links. The JSON report stays local and may contain private bookmarks. The actual browser tree is never modified. The comparison is URL-based and is not proof of complete folder equivalence, title fidelity, or browser metadata preservation.
 Tests: `node tests/test.cjs && node tests/audit.cjs`. Real GOLD reference structure checked with an lxml-derived DOM surrogate; native browser HTML parser/UI has not been tested for 0.2.0 because the local Chromium executable is unavailable. No personal content is packaged. License still pending.
+
+## 0.3.0 — Experience
+An Opera entry point for the existing personal intelligence platform, not a replacement for GOLD. Dashboard, navigation, global query, folder drill-down, resource detail, progressive result loading, audit and session metrics. GOLD detail shows stored documents, tags, projects, and recorded relationships; no generated answers, embeddings, live database or automated crawling. The reasoning engine is byte-identical to OSS01. Theme toggle is in-memory only. All data remains local, no telemetry or network permissions; opening a web link intentionally navigates to that website. Browser bookmarks are never edited.
+Run `node tests/test.cjs && node tests/audit.cjs && node tests/workspace.cjs`. JavaScript syntax and referenced DOM IDs checked. Browser UI rendering and real Opera integration are pending (local Chromium binary unavailable).
