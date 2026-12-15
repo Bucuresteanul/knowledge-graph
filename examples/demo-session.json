@@ -1,0 +1,466 @@
+{
+  "schema_version": 3,
+  "projects": [
+    "Open technology",
+    "AI & data",
+    "Research & education",
+    "Design & creativity",
+    "Privacy & security",
+    "Web standards"
+  ],
+  "resources": [
+    {
+      "id": "demo-1",
+      "t": "Mozilla",
+      "u": "https://www.mozilla.org/",
+      "h": "www.mozilla.org",
+      "p": "Open technology",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Open technology"
+      ],
+      "tags": [],
+      "documents": [
+        {
+          "name": "Synthetic example",
+          "text": "Demostración sintética. Esta ficha solo ilustra la recuperación de ejemplos; no constituye una investigación externa.",
+          "added": "2026-12-15"
+        }
+      ],
+      "relations": [
+        {
+          "target": "demo-2",
+          "type": "demo-same-category"
+        }
+      ]
+    },
+    {
+      "id": "demo-2",
+      "t": "Linux Foundation",
+      "u": "https://www.linuxfoundation.org/",
+      "h": "www.linuxfoundation.org",
+      "p": "Open technology",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Open technology"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-3",
+      "t": "GitHub",
+      "u": "https://github.com/",
+      "h": "github.com",
+      "p": "Open technology",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Open technology"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-4",
+      "t": "MDN Web Docs",
+      "u": "https://developer.mozilla.org/",
+      "h": "developer.mozilla.org",
+      "p": "Open technology",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Open technology"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-5",
+      "t": "Python",
+      "u": "https://www.python.org/",
+      "h": "www.python.org",
+      "p": "Open technology",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Open technology"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-6",
+      "t": "W3C",
+      "u": "https://www.w3.org/",
+      "h": "www.w3.org",
+      "p": "Open technology",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Open technology"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-7",
+      "t": "Hugging Face",
+      "u": "https://huggingface.co/",
+      "h": "huggingface.co",
+      "p": "AI & data",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "AI & data"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-8",
+      "t": "OpenAI",
+      "u": "https://openai.com/",
+      "h": "openai.com",
+      "p": "AI & data",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "AI & data"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-9",
+      "t": "Ollama",
+      "u": "https://ollama.com/",
+      "h": "ollama.com",
+      "p": "AI & data",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "AI & data"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-10",
+      "t": "arXiv",
+      "u": "https://arxiv.org/",
+      "h": "arxiv.org",
+      "p": "AI & data",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "AI & data"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-11",
+      "t": "Wikipedia",
+      "u": "https://www.wikipedia.org/",
+      "h": "www.wikipedia.org",
+      "p": "Research & education",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Research & education"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-12",
+      "t": "OpenStreetMap",
+      "u": "https://www.openstreetmap.org/",
+      "h": "www.openstreetmap.org",
+      "p": "Research & education",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Research & education"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-13",
+      "t": "Internet Archive",
+      "u": "https://archive.org/",
+      "h": "archive.org",
+      "p": "Research & education",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Research & education"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-14",
+      "t": "Project Gutenberg",
+      "u": "https://www.gutenberg.org/",
+      "h": "www.gutenberg.org",
+      "p": "Research & education",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Research & education"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-15",
+      "t": "DOAJ",
+      "u": "https://doaj.org/",
+      "h": "doaj.org",
+      "p": "Research & education",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Research & education"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-16",
+      "t": "Europeana",
+      "u": "https://www.europeana.eu/",
+      "h": "www.europeana.eu",
+      "p": "Research & education",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Research & education"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-17",
+      "t": "Blender",
+      "u": "https://www.blender.org/",
+      "h": "www.blender.org",
+      "p": "Design & creativity",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Design & creativity"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-18",
+      "t": "Krita",
+      "u": "https://krita.org/",
+      "h": "krita.org",
+      "p": "Design & creativity",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Design & creativity"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-19",
+      "t": "Inkscape",
+      "u": "https://inkscape.org/",
+      "h": "inkscape.org",
+      "p": "Design & creativity",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Design & creativity"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-20",
+      "t": "Openverse",
+      "u": "https://openverse.org/",
+      "h": "openverse.org",
+      "p": "Design & creativity",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Design & creativity"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-21",
+      "t": "EFF",
+      "u": "https://www.eff.org/",
+      "h": "www.eff.org",
+      "p": "Privacy & security",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Privacy & security"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-22",
+      "t": "Tor Project",
+      "u": "https://www.torproject.org/",
+      "h": "www.torproject.org",
+      "p": "Privacy & security",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Privacy & security"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-23",
+      "t": "OWASP",
+      "u": "https://owasp.org/",
+      "h": "owasp.org",
+      "p": "Privacy & security",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Privacy & security"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-24",
+      "t": "Opera Web AI",
+      "u": "https://next.opera.com/web-ai/",
+      "h": "next.opera.com",
+      "p": "Web standards",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Web standards"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-25",
+      "t": "WebMCP example",
+      "u": "https://next.opera.com/webmcp/hello/",
+      "h": "next.opera.com",
+      "p": "Web standards",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Web standards"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    },
+    {
+      "id": "demo-26",
+      "t": "Model Context Protocol",
+      "u": "https://modelcontextprotocol.io/",
+      "h": "modelcontextprotocol.io",
+      "p": "Web standards",
+      "kind": "bookmark",
+      "web": "",
+      "notes_user": "",
+      "source": "public-demo",
+      "projects": [
+        "Web standards"
+      ],
+      "tags": [],
+      "documents": [],
+      "relations": []
+    }
+  ]
+}

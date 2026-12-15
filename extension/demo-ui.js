@@ -1,0 +1,7 @@
+(function(root){'use strict';
+const $=id=>document.getElementById(id);
+function item(title,url,status){const div=document.createElement('article');div.className='demo-item';const a=document.createElement('a');a.textContent=title;a.href=url;a.target='_blank';a.rel='noopener noreferrer';const small=document.createElement('small');small.textContent=status;div.append(KGResourceIcons.node({t:title,u:url,h:new URL(url).hostname}),a,small);return div;}
+function render(){const p=$('demo-projects'),s=$('demo-samples');p.replaceChildren();s.replaceChildren();for(const [title,url,status] of KGDemo.projects)p.append(item(title,url,({verified:'Public site checked',linked:'Official site link',pending:'Availability not verified'})[status]));for(const [group,title,url] of KGDemo.samples)s.append(item(title,url,group));}
+$('demo-export').onclick=()=>{const groups=new Map();for(const [group,title,url] of KGDemo.samples){if(!groups.has(group))groups.set(group,[]);groups.get(group).push({title,url});}if($('demo-with-projects').checked)groups.set('Featured projects (availability varies)',KGDemo.projects.map(([title,url])=>({title,url})));const tree=[{title:'Knowledge Graph — demo',children:[...groups].map(([title,children])=>({title,children}))}];const url=URL.createObjectURL(new Blob([KGBookmarks.exportHTML(tree)],{type:'text/html;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='KG-DEMO.html';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);};
+render();
+})(globalThis);

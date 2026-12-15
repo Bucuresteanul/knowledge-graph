@@ -1,6 +1,10 @@
 # Universal Knowledge Graph — Personal Knowledge Intelligence AI Engine
-## Release gate (candidate 0.8.0)
+## Release gate (candidate 0.9.0)
 - Source retained in private GitHub pending approval to publish. Proposed license MPL-2.0; this is a proposal, not an effective grant. Verify ownership and third-party provenance of all historical GOLD engines before adding a license. No third-party model weights, user bookmark exports, GOLD datasets or credentials should enter the repo.
 - Before a public tag: native Opera tests on supported Windows/macOS hardware and with Web AI disabled; confirm WebMCP extension-origin support; audit storage, permissions, import partial failures, journal restore and parallel changes; review accessibility, translation coverage, privacy notices and store policies; independently review security; review license and decide publisher identity.
 - No analytics, subscriptions, remote API requests or server infrastructure. The native browser model must be enabled/available in browser settings; extension cannot install/enable a model on behalf of the user. Source-only private archive, no extension store publication yet.
 - Run Node 20+ `for f in tests/*.cjs; do node "$f" || exit; done` (Node 24 used for this candidate). Test with a separate browser profile and synthetic bookmarks before real collections.
+
+0.9: Review public demo links and publisher disclosure; all example content is separate from historical user exports. Verify favicon permission and native API support in Opera; benchmark full classification on large libraries and inspect user preference isolation. Before a public repository, audit *all historical Git objects*, not just current tree, and review project URL availability. License still proposed, publication not performed.
+
+OSS09 validation: unit and simulated AI/browser regression passed. Attempted Chromium UI smoke test could not start because its executable was missing in the environment. Native Opera rendering, favicon and AI integration remain unverified. The current-tree URL allowlist and basic secret-pattern audit are not a certification of history or ownership.

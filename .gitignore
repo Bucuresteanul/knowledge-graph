@@ -6,3 +6,8 @@ SESSION*.json
 *.pem
 .env*
 node_modules/
+*.zip
+private/
+gold-source/
+*.kgvault
+*.key
