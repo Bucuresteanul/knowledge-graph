@@ -1,0 +1,11 @@
+(function(root){'use strict';
+const $=id=>document.getElementById(id);
+let prepared=null,controller=null,revision=0;
+function reset(){revision++;controller?.abort();controller=null;prepared=null;$('ai-preview').textContent='';$('ai-answer').textContent='';$('ai-generate').disabled=true;$('ai-stop').disabled=true;$('ai-status').textContent='Prepara una consulta para revisar el contexto.';}
+async function detect(){try{const a=await KGLocalAI.availability(root.LanguageModel);$('ai-availability').textContent=({available:'Modelo local disponible',unsupported:'API no expuesta en esta instalación',unavailable:'Modelo no disponible en este dispositivo',downloadable:'Modelo pendiente de descarga',downloading:'Descargando modelo'})[a]||'Estado: '+a;}catch(e){$('ai-availability').textContent='No se pudo comprobar el modelo local.';}}
+function prepare(session,rows){reset();try{prepared=KGLocalAI.context($('ai-question').value,session,rows,KGCognitive,KGReason);$('ai-preview').textContent=JSON.stringify(prepared.items,null,2);$('ai-status').textContent=prepared.items.length+' coincidencias · '+prepared.source+' · revisa antes de generar.';$('ai-generate').disabled=!prepared.items.length;}catch(e){$('ai-status').textContent=e.message;}}
+$('ai-question').oninput=reset;$('ai-detect').onclick=detect;
+$('ai-stop').onclick=()=>{reset();$('ai-status').textContent='Consulta cancelada; contexto descartado.';};
+$('ai-generate').onclick=async()=>{if(!prepared||controller)return;const c=prepared,r=revision;controller=new AbortController();const signal=controller.signal;$('ai-generate').disabled=true;$('ai-stop').disabled=false;$('ai-answer').textContent='';$('ai-status').textContent='Generando con el modelo del navegador…';try{const answer=await KGLocalAI.generate(root.LanguageModel,c,signal);if(r!==revision)return;const bad=KGLocalAI.unknownCitations(answer,c);$('ai-answer').textContent=answer;$('ai-status').textContent=bad.length?'Advertencia: referencias no presentes en el contexto: '+bad.join(', '):'Respuesta generada por IA; las afirmaciones no se han verificado.';}catch(e){if(r===revision)$('ai-status').textContent='No se completó: '+e.message;}finally{if(r===revision){controller=null;$('ai-generate').disabled=false;$('ai-stop').disabled=true;}}};
+root.KGAIUI={reset,detect,prepare};
+})(globalThis);
