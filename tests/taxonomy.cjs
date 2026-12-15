@@ -1,0 +1,5 @@
+const assert=require('node:assert/strict'),kg=require('../extension/taxonomy.js'),engine=require('../extension/automation-engine.js');
+const p=kg.fromFolders([{path:['A','B']},{path:['A','C']}]);assert.equal(p.paths.length,3);assert.throws(()=>kg.validate({...p,url:'private'}));assert.throws(()=>kg.validate({...p,paths:[['A','B']]}));assert.throws(()=>kg.validate({...p,paths:[['A'],['A']]}));assert.throws(()=>kg.validate({...p,paths:[['']]}));
+const a=kg.route(p,[{t:'A',path:['wrapper','A','B'],u:'https://example.test'},{t:'Other',path:['B'],u:'https://example.test'}],engine);assert.deepEqual(a[0].path,['A','B']);assert.deepEqual(a[1].path,['Por revisar (perfil)']);assert.deepEqual(p.paths,[['A'],['A','B'],['A','C']]);
+for(const l of ['es','ro','en']){const q=kg.professional(l);assert.equal(q.paths.length,20);assert.equal(new Set(q.paths.flat()).size,20);const r=kg.route(q,[{t:'Bitcoin',path:[],u:'https://example.test'}],engine,l,true);assert.deepEqual(r[0].path,q.paths[6]);}
+console.log('Taxonomy profile tests passed');
