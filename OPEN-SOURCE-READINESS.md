@@ -1,0 +1,6 @@
+# Universal Knowledge Graph — Personal Knowledge Intelligence AI Engine
+## Release gate (candidate 0.8.0)
+- Source retained in private GitHub pending approval to publish. Proposed license MPL-2.0; this is a proposal, not an effective grant. Verify ownership and third-party provenance of all historical GOLD engines before adding a license. No third-party model weights, user bookmark exports, GOLD datasets or credentials should enter the repo.
+- Before a public tag: native Opera tests on supported Windows/macOS hardware and with Web AI disabled; confirm WebMCP extension-origin support; audit storage, permissions, import partial failures, journal restore and parallel changes; review accessibility, translation coverage, privacy notices and store policies; independently review security; review license and decide publisher identity.
+- No analytics, subscriptions, remote API requests or server infrastructure. The native browser model must be enabled/available in browser settings; extension cannot install/enable a model on behalf of the user. Source-only private archive, no extension store publication yet.
+- Run Node 20+ `for f in tests/*.cjs; do node "$f" || exit; done` (Node 24 used for this candidate). Test with a separate browser profile and synthetic bookmarks before real collections.
