@@ -9,7 +9,7 @@ const projects=[
 ['DOT.FLORIST','https://dot.florist/','pending']
 ];
 const samples=[
-['Open technology','Mozilla','https://www.mozilla.org/'],['Open technology','Linux Foundation','https://www.linuxfoundation.org/'],['Open technology','GitHub','https://github.com/'],['Open technology','MDN Web Docs','https://developer.mozilla.org/'],['Open technology','Python','https://www.python.org/'],['Open technology','W3C','https://www.w3.org/'],
+['Open technology','WHATWG','https://whatwg.org/'],['Open technology','Linux Foundation','https://www.linuxfoundation.org/'],['Open technology','GitHub','https://github.com/'],['Open technology','Apache Software Foundation','https://www.apache.org/'],['Open technology','Python','https://www.python.org/'],['Open technology','W3C','https://www.w3.org/'],
 ['AI & data','Hugging Face','https://huggingface.co/'],['AI & data','OpenAI','https://openai.com/'],['AI & data','Ollama','https://ollama.com/'],['AI & data','arXiv','https://arxiv.org/'],
 ['Research & education','Wikipedia','https://www.wikipedia.org/'],['Research & education','OpenStreetMap','https://www.openstreetmap.org/'],['Research & education','Internet Archive','https://archive.org/'],['Research & education','Project Gutenberg','https://www.gutenberg.org/'],['Research & education','DOAJ','https://doaj.org/'],['Research & education','Europeana','https://www.europeana.eu/'],
 ['Design & creativity','Blender','https://www.blender.org/'],['Design & creativity','Krita','https://krita.org/'],['Design & creativity','Inkscape','https://inkscape.org/'],['Design & creativity','Openverse','https://openverse.org/'],

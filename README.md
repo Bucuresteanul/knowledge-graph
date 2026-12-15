@@ -63,3 +63,11 @@ Full native classification attempts all bookmarks (up to 10,000) in batches of 1
 User may create virtual categories, correct a bookmark classification and optionally apply that preference to future entries of the same domain. Local preference storage stores hashed resource identity/domain and category assignments plus user-defined category names (not encrypted GOLD data). Corrections outrank native suggestions. Reset preferences does not change browser bookmarks. Auto view paginates category resources; original hierarchy preserved.
 Native favicon permission exposes the local Chromium extension favicon endpoint; no external favicon service or broad host permissions. Opera compatibility is not verified; fallback initials or browser default icon may display where actual icon is unavailable. New permission may warn the user. Icons are shown in the extension interface, not the native bookmark toolbar.
 Public demo and optional publisher-promotional links are separately curated; default demo export excludes featured projects and none are imported automatically. See DEMO-CATALOG.md and examples/. No personal GOLD session or bookmark export in release.
+
+## 1.0.0 — first release candidate, by BanIKa
+Created by [BanIKa](https://github.com/Bucuresteanul) · [patoshi.agency](https://patoshi.agency/).
+- Six compact umbrella categories, with existing fine-grained classifications preserved as subcategories. User categories are grouped separately.
+- Website icons are obtained from the browser favicon cache; missing icons fall back to a globe. Folder symbols are thematic, displayed directly before folder names. They can repeat for the same topic.
+- Optional native Opera folder-name prefixes (not replacement of native folder icon artwork). Confirm the preview before applying. A local journal supports restoring original names, skipping changed or managed folders. No movement or removal is performed.
+- Suggestion composer: review text locally before continuing to GitHub Issues. No data is attached automatically; GitHub receives the entered text only when the user explicitly follows the link. Repository must be public and Issues enabled for general access.
+- The demo replaces Mozilla and MDN with WHATWG and Apache Software Foundation.

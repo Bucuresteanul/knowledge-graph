@@ -11,9 +11,9 @@
   "resources": [
     {
       "id": "demo-1",
-      "t": "Mozilla",
-      "u": "https://www.mozilla.org/",
-      "h": "www.mozilla.org",
+      "t": "WHATWG",
+      "u": "https://whatwg.org/",
+      "h": "whatwg.org",
       "p": "Open technology",
       "kind": "bookmark",
       "web": "",
@@ -73,9 +73,9 @@
     },
     {
       "id": "demo-4",
-      "t": "MDN Web Docs",
-      "u": "https://developer.mozilla.org/",
-      "h": "developer.mozilla.org",
+      "t": "Apache Software Foundation",
+      "u": "https://www.apache.org/",
+      "h": "www.apache.org",
       "p": "Open technology",
       "kind": "bookmark",
       "web": "",
