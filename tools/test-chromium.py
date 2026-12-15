@@ -2,9 +2,11 @@
 """Static package regression; no native browser is launched."""
 import hashlib, json, pathlib, re, subprocess, sys, tempfile, zipfile
 ROOT=pathlib.Path(__file__).resolve().parents[1]
+targets = sys.argv[1:] or ['chrome','edge']
+assert all(t in ('chrome','edge') for t in targets)
 with tempfile.TemporaryDirectory() as d:
     d=pathlib.Path(d)
-    for target in ['chrome','edge']:
+    for target in targets:
         a,b=d/(target+'.zip'),d/(target+'2.zip')
         for f in [a,b]:
             subprocess.run([sys.executable,str(ROOT/'tools/build-chromium.py'),target,str(f)],check=True,capture_output=True)
