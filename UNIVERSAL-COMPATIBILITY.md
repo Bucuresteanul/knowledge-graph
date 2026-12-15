@@ -1,0 +1,6 @@
+# Universal Compatibility Intelligence
+One canonical core; independent store artifacts. The runtime checks optional APIs and declared permissions rather than guessing from the browser name. Firefox deliberately disables optional native providers in this candidate. An API detection or availability report is not a functional certification.
+
+The home page reports capabilities without capturing a tab, reading bookmark metadata, registering tools or creating models. Availability probes time out after two seconds. A model is created only when the provider reports available. Local keyword search, conservative import, rule-based classification and generic resource icons remain usable without native AI. No remote fallback, telemetry or extra permissions.
+
+Release gates: run independent static/reproducibility checks for each target, then install the exact package in a clean native browser profile and manually verify import, recovery, taxonomy preservation, icons, UI and any reported native AI capability. A native failure blocks that browser only unless it implicates shared code. Do not equate STATIC_PASS to publication readiness or automatically submit packages. Preserve already submitted versions.

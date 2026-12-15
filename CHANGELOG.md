@@ -84,3 +84,9 @@ Created by [BanIKa](https://github.com/Bucuresteanul) · [patoshi.agency](https:
 - Advanced generic 20-root taxonomy and private folder-only custom profile; explicit import preview with exact-path matching and conservative local routing.
 - Existing browser folders and toolbar are never changed by selecting a profile.
 - Custom profile is stored locally, unencrypted, until forgotten. No private profile is shipped.
+
+## 1.3.0 — Compatibility candidate
+- Shared capability policy: optional native AI, WebMCP, favicons and page summaries.
+- Read-only capability report in Spanish, English and Romanian; bounded availability checks.
+- No implicit model downloads or remote fallback. Firefox remains local-only by policy.
+- Candidate only: native browser testing and store review are separate gates.
