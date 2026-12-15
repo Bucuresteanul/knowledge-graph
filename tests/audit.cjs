@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict');
+const {compare}=require('../extension/audit.js');
+const row=(u,path)=>({u,path,p:path.join(' / ')});
+const expected=[row('a',['A']),row('b',['B']),row('c',['C'])];
+const actual=[row('a',['Imported','A']),row('a',['Other']),row('b',['Wrong']),row('d',['D'])];
+const r=compare(actual,expected);
+assert.equal(r.actual,4);assert.equal(r.actualUnique,3);assert.equal(r.expectedUnique,3);
+assert.deepEqual(r.missing.map(x=>x.url),['c']);assert.deepEqual(r.extra.map(x=>x.url),['d']);
+assert.deepEqual(r.duplicates.map(x=>x.url),['a']);assert.deepEqual(r.pathDifferences.map(x=>x.url),['b']);
+assert.equal(compare([row('a',['A / B'])],[row('a',['A','B'])]).pathDifferences.length,1);
+assert.equal(compare([row('a',['A'])],[row('a',['A'])]).missing.length,0);
+assert.equal(compare([],[]).actualUnique,0);
+console.log('10 audit assertions passed');
